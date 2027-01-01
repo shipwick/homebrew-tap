@@ -10,10 +10,11 @@ Upgrade with `brew upgrade shipwick`. Shell completions for bash, zsh and fish
 are installed along with it.
 
 This installs the CLI only. The server side — the agent, Caddy and the
-dashboard — is set up on the server itself:
+dashboard — is set up with `shipwick server install`, which works over SSH, or
+on the server itself:
 [Install Shipwick on a server](https://shipwick.com/docs/getting-started/install).
 
-## How the tap is maintained
+## How it is maintained
 
 `Formula/shipwick.rb` is generated, never edited:
 
@@ -33,8 +34,17 @@ Actions tab or with `gh workflow run update.yml -R shipwick/homebrew-tap`.
 The *Test* workflow installs the formula on macOS and on Linux, and runs
 `brew test` and `brew audit --strict`.
 
+## Problems
+
 Problems with the CLI itself belong in
-[shipwick/shipwick](https://github.com/shipwick/shipwick/issues).
+[shipwick/shipwick](https://github.com/shipwick/shipwick/issues); problems with
+the formula, in this repository's issues.
+
+## Security
+
+Report vulnerabilities privately, as the
+[security policy](https://github.com/shipwick/.github/blob/main/SECURITY.md)
+describes.
 
 ## License
 
